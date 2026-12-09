@@ -22,7 +22,7 @@ jobs:
       # fail_on_error stops the job before the push: a failed fetch keeps
       # yesterday's images instead of publishing an error card.
       - name: Stats card (dark)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=tokyonight&${{ env.CARD_OPTS }}
@@ -30,7 +30,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Stats card (light)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=default&${{ env.CARD_OPTS }}
@@ -38,7 +38,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Top languages card (dark)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&${{ env.CARD_OPTS }}
@@ -46,7 +46,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Top languages card (light)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=default&${{ env.CARD_OPTS }}
@@ -54,7 +54,7 @@ jobs:
           fail_on_error: "true"
 
       - name: 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
@@ -63,7 +63,7 @@ jobs:
         run: cp profile-3d-contrib/profile-green-animate.svg profile-3d-contrib/profile-night-rainbow.svg dist/
 
       - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
         with:
           target_branch: output
           build_dir: dist
