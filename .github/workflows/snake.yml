@@ -1,4 +1,4 @@
-name: Generate Snake animation
+name: Generate profile images (snake + stats)
 
 on:
   schedule:
@@ -23,6 +23,26 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      # Stats cards are rendered here instead of the public
+      # github-readme-stats.vercel.app instance, which can be paused.
+      # fail_on_error stops the job before the push, so a failed fetch
+      # keeps yesterday's cards on the output branch instead of an error card.
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true
+          path: dist/stats.svg
+          fail_on_error: "true"
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&theme=tokyonight&langs_count=8
+          path: dist/top-langs.svg
+          fail_on_error: "true"
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

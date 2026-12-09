@@ -107,8 +107,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fabiodalez-dev&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabiodalez-dev&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="top languages" />
+  <img height="165" src="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/stats.svg" alt="stats" />
+  <img height="165" src="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/top-langs.svg" alt="top languages" />
 </p>
 
 <p align="center">
