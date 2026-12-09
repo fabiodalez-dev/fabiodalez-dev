@@ -104,23 +104,39 @@
 
 ---
 
-### 📊 GitHub stats
+### 🧊 Contributions in 3D
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/stats.svg" alt="stats" />
-  <img height="165" src="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/top-langs.svg" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fabiodalez-dev&hide_border=true&theme=tokyonight" alt="streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/profile-green-animate.svg" />
+    <img src="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/profile-night-rainbow.svg" alt="3D contribution graph" />
+  </picture>
 </p>
 
 ---
 
-### 🐍 Contribution graph
+### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/github-snake-dark.svg" alt="snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/stats-light.svg" />
+    <img height="165" src="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/stats-dark.svg" alt="stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/top-langs-light.svg" />
+    <img height="165" src="https://raw.githubusercontent.com/fabiodalez-dev/fabiodalez-dev/output/top-langs-dark.svg" alt="top languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=fabiodalez-dev&hide_border=true&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=fabiodalez-dev&hide_border=true&theme=default" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=fabiodalez-dev&hide_border=true&theme=tokyonight" alt="streak" />
+  </picture>
 </p>
 
 <p align="center"><sub>⭐ If any of these projects help you, a star is always appreciated.</sub></p>
